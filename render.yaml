@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ultramacro-license
+    env: python
+    buildCommand: pip install flask
+    startCommand: python server.py
+    envVars:
+      - key: ADMIN_TOKEN
+        value: change_this_please
